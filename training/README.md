@@ -1,5 +1,18 @@
 # Training the sign detector
 
+## Fast start: train a first model from Mapillary photos (no labeling needed)
+Mapillary already outlined and classified many signs in Sulphur. `mapillary_to_coco.py` turns
+those into a starter dataset in your class names:
+
+    pip install requests pillow mapbox-vector-tile
+    python sulphur_mapillary.py                  # once, makes mapillary_sulphur/signs.csv
+    python make_label_config.py "<spreadsheet>.csv"
+    python mapillary_to_coco.py "<spreadsheet>.csv"   # makes ./dataset/train and ./dataset/val
+
+Then zip `dataset`, upload it to Colab, and run `train_detector.py` (header explains the steps).
+The labels are Mapillary's guesses, so expect some mistakes and weak results on rare signs and
+on street names. Use this first model to pre-label your own photos, correct them, and retrain.
+
 ## Step 1 - Finalise the class list
 Edit the "City Sign Inventory - Draft Class List" spreadsheet (uncheck signs you don't have),
 download as CSV, then:
