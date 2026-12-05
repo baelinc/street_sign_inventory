@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/preview"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_margin="12dp" android:padding="8dp"
+        android:background="#99000000" android:textColor="#FFFFFF"
+        android:text="Idle" />
+
+    <LinearLayout
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end" android:layout_margin="16dp"
+        android:orientation="horizontal">
+        <Button android:id="@+id/toggle" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Start survey" />
+        <Button android:id="@+id/collect" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Collect photos" />
+        <Button android:id="@+id/export" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Export" />
+    </LinearLayout>
+</FrameLayout>
