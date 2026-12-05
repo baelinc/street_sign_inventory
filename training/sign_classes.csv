@@ -1,0 +1,80 @@
+Keep,Code,Sign name
+TRUE,R1-1,Stop
+TRUE,R1-2,Yield
+TRUE,R1-5,Yield Here to Pedestrians
+TRUE,R1-6,In-Street Pedestrian Crossing
+TRUE,R1-3P,All Way (plaque)
+TRUE,R2-1 (15),Speed Limit 15
+TRUE,R2-1 (20),Speed Limit 20
+TRUE,R2-1 (25),Speed Limit 25
+TRUE,R2-1 (30),Speed Limit 30
+TRUE,R2-1 (35),Speed Limit 35
+TRUE,R2-1 (40),Speed Limit 40
+TRUE,R2-1 (45),Speed Limit 45
+TRUE,R2-1 (50),Speed Limit 50
+TRUE,R2-1 (55),Speed Limit 55
+TRUE,R3-1,No Right Turn
+TRUE,R3-2,No Left Turn
+TRUE,R3-3,No Turns
+TRUE,R3-4,No U-Turn
+TRUE,R3-5,Mandatory Movement Lane Control
+TRUE,R3-7,Lane Must Turn (Left or Right)
+TRUE,R3-17,Bike Lane
+TRUE,R4-1,Do Not Pass
+TRUE,R4-7,Keep Right
+TRUE,R4-8,Keep Left
+TRUE,R4-11,Bicycles May Use Full Lane
+TRUE,R5-1,Do Not Enter
+TRUE,R5-1a,Wrong Way
+TRUE,R6-1,One Way
+TRUE,R7/R8 series,"Parking restrictions (time limits, no parking, tow-away)"
+TRUE,R7-8,Reserved Parking (accessible)
+TRUE,R8-3,No Parking (symbol)
+TRUE,R9-3,No Pedestrian Crossing
+TRUE,R10-3,Pedestrian Push Button
+TRUE,R10-6,Stop Here on Red
+TRUE,R10-11,No Turn on Red
+TRUE,R10-12,Left Turn Yield on Green
+TRUE,R11-2,Road Closed
+TRUE,R15-1,Railroad Crossbuck
+TRUE,R15-2,Number of Tracks (plaque)
+TRUE,W1-1,Turn
+TRUE,W1-2,Curve
+TRUE,W1-3,Reverse Turn
+TRUE,W1-4,Reverse Curve
+TRUE,W1-6,Large Arrow (one direction)
+TRUE,W1-8,Chevron Alignment
+TRUE,W2-1,Cross Road
+TRUE,W2-2,Side Road
+TRUE,W2-4,T-Intersection
+TRUE,W2-5,Y-Intersection
+TRUE,W3-1,Stop Ahead
+TRUE,W3-2,Yield Ahead
+TRUE,W3-3,Signal Ahead
+TRUE,W4-1,Merge
+TRUE,W4-2,Lane Ends
+TRUE,W5-1,Road Narrows
+TRUE,W6-3,Two-Way Traffic
+TRUE,W8-1,Bump
+TRUE,W10-1,Railroad Advance Warning
+TRUE,W11-1,Bicycle Crossing
+TRUE,W11-2,Pedestrian Crossing
+TRUE,W13-1P,Advisory Speed (plaque)
+TRUE,W14-1,Dead End
+TRUE,W14-2,No Outlet
+TRUE,W17-1,Speed Hump
+TRUE,S1-1,School Crossing
+TRUE,S3-1,School Bus Stop Ahead
+TRUE,S5-1,School Speed Limit
+TRUE,D3-1,Street Name
+TRUE,D11-1,Bike Route
+TRUE,M1-1,Interstate Route Marker
+TRUE,M1-4,US Route Marker
+TRUE,M1-5,State Route Marker
+TRUE,M3-1 to M3-4,Cardinal Direction Plaques (N/E/S/W)
+TRUE,M6-1,Directional Arrow (plaque)
+TRUE,Custom,Permit Parking Zone
+TRUE,Custom,Bus Stop
+TRUE,Custom,Neighborhood or Historic District
+TRUE,Custom,Wayfinding or Attraction
+TRUE,Custom,Unknown sign
